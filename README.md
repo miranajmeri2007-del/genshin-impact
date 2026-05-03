@@ -1,0 +1,2 @@
+# genshin-impact
+character selection
